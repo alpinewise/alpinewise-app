@@ -32,17 +32,13 @@ To ask about joining the beta, email [alpinewise.ai@gmail.com](mailto:alpinewise
 
 ## Download
 
-- App Store: `APP-STORE-LINK` (coming soon)
-- Google Play: `GOOGLE-PLAY-LINK` (coming soon)
-
-Links will appear here when the apps are released.
+App Store and Google Play links will appear here when the apps are released.
 
 ## Guides
 
 - [How planning works](docs/how-planning-works.md)
 - [The route catalog](docs/route-catalog.md)
 - [Privacy summary](docs/privacy.md)
-- [Screenshots](media/screenshots/)
 
 ## Support the project
 
@@ -57,3 +53,5 @@ The text and images in this repository are licensed under [Creative Commons Attr
 The AlpineWise app's source code is not public and is not covered by this licence.
 
 The AlpineWise name and logo are not licensed for use; CC BY 4.0 covers the text and images only.
+
+Maps, map imagery and other third-party content that appear in screenshots stay under their owners' terms and are not covered by this licence.

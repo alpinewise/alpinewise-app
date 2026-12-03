@@ -5,7 +5,7 @@ You pick a route, your dates and a few preferences. AlpineWise turns what it kno
 ## What you enter
 
 - **The route.** Search the catalog by name or area, browse routes near you, or start from a recommendation.
-- **Your dates.** A single day or a range. For a range, AlpineWise picks the day in it with the best forecast. Turn on **Multi-day trip** to plan a longer route over several days.
+- **Your dates.** A single day or a range. For a range, AlpineWise suggests a day in it, based on the forecast. Turn on **Multi-day trip** to plan a longer route over several days.
 - **Your preferences.** Your experience level and pace, and the weather limits you're willing to climb in.
 
 ## What a plan contains
