@@ -1,0 +1,39 @@
+TITLE
+AlpineWise: plan the whole climbing day (Direct North Ridge, Mt Stuart)
+
+DESCRIPTION
+AlpineWise is a trip planner for alpine multipitch climbs. Pick a route, your date and your preferences, and it plans the whole day against sunrise and sunset: when to leave the car, reaching the route, topping out and the descent, timed at your own pace.
+
+In this walkthrough we plan the Direct North Ridge of Mt Stuart, in Washington, in the iOS app. The plan shows its call and its reasons, the weather and avalanche forecasts for the date as they stood when the plan was made, the route's pitches, a map of approach and descent options, topos, route videos, the sources it drew on, and where every time comes from. You can ask follow-up questions about a saved plan and read what other climbers post about each place.
+
+AlpineWise is a decision aid, not a guarantee. It doesn't check closures. Check access and current conditions before you go. Forecasts, sources and times can be wrong or out of date.
+
+The example plan was made on December 2 and is shown for illustration only.
+
+AlpineWise is in an invite-only beta on iOS. An Android app is on its way.
+Learn more: https://alpinewise.github.io/
+
+Chapters (intro-video.mp4, 1:21)
+0:00 Pick a route
+0:16 The plan and its reasons
+0:28 Trip schedule and conditions
+0:39 Map, photos, videos and times
+0:53 Sources, check before you go, follow-ups, community
+1:06 A decision aid, not a guarantee
+
+Narration is a synthetic voice. No music.
+
+TAGS
+alpine climbing, multipitch, trip planning, mountaineering, Mt Stuart, Direct North Ridge, climbing app
+
+LONGER VERSION (intro-video-full.mp4, 2:03; subtitles intro-video-full.en.srt)
+If you upload the full walkthrough instead, use these chapters:
+0:00 Pick a route
+0:12 Your date, preferences and planning
+0:25 The plan and its reasons
+0:39 Trip schedule and conditions
+0:55 Route details and map
+1:06 Topos, videos and where the times come from
+1:20 Your pace, sources and check before you go
+1:33 Follow-ups and community
+1:46 A decision aid, not a guarantee

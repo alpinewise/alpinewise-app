@@ -1,0 +1,5 @@
+# Rendered videos: hosted on YouTube, too large for git
+media/*.mp4
+
+# macOS Finder files
+.DS_Store

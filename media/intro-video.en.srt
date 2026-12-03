@@ -1,0 +1,87 @@
+1
+00:00:00,350 --> 00:00:04,236
+AlpineWise: trip planning for alpine multipitch climbs.
+
+2
+00:00:04,840 --> 00:00:07,144
+Pick a route from the reviewed catalog.
+
+3
+00:00:07,144 --> 00:00:09,803
+Here, the Direct North Ridge on Mount Stuart.
+
+4
+00:00:10,400 --> 00:00:15,470
+Set your date, when you leave the car, how your party climbs, and your weather limits.
+
+5
+00:00:16,070 --> 00:00:19,236
+Then AlpineWise researches the route and builds the plan.
+
+6
+00:00:19,840 --> 00:00:22,490
+You get a whole-day plan with its reasons.
+
+7
+00:00:22,490 --> 00:00:27,602
+Here, a conditional go: you'd be back long after dark, so it suggests three days.
+
+8
+00:00:28,200 --> 00:00:31,412
+The schedule lays out the day against sunrise and sunset.
+
+9
+00:00:32,010 --> 00:00:36,444
+Conditions shows the forecasts for your date, as they stood when the plan was made.
+
+10
+00:00:37,040 --> 00:00:39,013
+Route details lists every pitch.
+
+11
+00:00:39,610 --> 00:00:43,774
+The map shows approach and descent options from climbers' GPS tracks.
+
+12
+00:00:44,370 --> 00:00:46,862
+Topos and photos, each one credited.
+
+13
+00:00:47,460 --> 00:00:48,769
+And route videos.
+
+14
+00:00:49,370 --> 00:00:53,047
+Every time shows where it came from, timed at your own pace.
+
+15
+00:00:53,650 --> 00:00:56,249
+Sources lists every page the plan drew on.
+
+16
+00:00:56,850 --> 00:00:59,052
+And a list of what to check before you go.
+
+17
+00:00:59,650 --> 00:01:02,272
+Ask follow-up questions about a saved plan.
+
+18
+00:01:02,870 --> 00:01:05,882
+And see what other climbers report, by place.
+
+19
+00:01:06,480 --> 00:01:08,215
+AlpineWise is a decision aid.
+
+20
+00:01:08,215 --> 00:01:13,002
+It doesn't check closures, so check access and current conditions before you go.
+
+21
+00:01:13,600 --> 00:01:17,479
+Invite-only beta on iOS, with Android on its way.
+
+22
+00:01:17,479 --> 00:01:20,250
+Learn more at alpinewise.github.io.
