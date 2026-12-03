@@ -3,3 +3,6 @@ media/*.mp4
 
 # macOS Finder files
 .DS_Store
+
+# trail tool cache
+graft/
