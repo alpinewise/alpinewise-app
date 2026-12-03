@@ -46,7 +46,7 @@ Links will appear here when the apps are released.
 
 ## Support the project
 
-[![Support AlpineWise on Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20AlpineWise-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/<username>)
+[![Support AlpineWise on Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20AlpineWise-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/alpinewise)
 
 If AlpineWise is useful to you, you can leave a one-time gift on Ko-fi. A gift is optional and gives nothing in return: no features, no higher limits and no beta access, and it doesn't speed up an invitation. AlpineWise is not a charity, and gifts are not tax-deductible.
 
