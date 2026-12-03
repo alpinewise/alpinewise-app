@@ -1,0 +1,111 @@
+1
+00:00:00,350 --> 00:00:04,636
+This is AlpineWise: trip planning for alpine multipitch climbs.
+
+2
+00:00:05,240 --> 00:00:08,264
+Start by picking a route from the reviewed catalog.
+
+3
+00:00:08,264 --> 00:00:11,821
+Here, the Direct North Ridge on Mount Stuart, in Washington.
+
+4
+00:00:12,420 --> 00:00:18,243
+Choose your date, when you'll leave the car, how your party climbs, and the weather limits you'll accept.
+
+5
+00:00:18,243 --> 00:00:19,407
+Then create the plan.
+
+6
+00:00:20,010 --> 00:00:22,753
+AlpineWise researches the route and builds your plan.
+
+7
+00:00:22,753 --> 00:00:24,616
+It keeps going if you leave the app.
+
+8
+00:00:25,220 --> 00:00:28,433
+You get a whole-day plan with a clear call and its reasons.
+
+9
+00:00:28,433 --> 00:00:35,676
+Here it's a conditional go: you'd leave the car before sunrise and be back long after dark, so it suggests planning a three-day trip.
+
+10
+00:00:36,280 --> 00:00:38,264
+Everything else is one tap away.
+
+11
+00:00:38,860 --> 00:00:46,228
+The trip schedule lays out the day against sunrise and sunset: leaving the car, reaching the route, topping out, and the descent.
+
+12
+00:00:46,830 --> 00:00:52,518
+Conditions shows the weather and avalanche forecasts for your date, as they stood when the plan was made.
+
+13
+00:00:52,518 --> 00:00:54,793
+It doesn't check closures, and it says so.
+
+14
+00:00:55,390 --> 00:01:00,346
+Route details lists the grade, the length, and every pitch, from the route's sources.
+
+15
+00:01:00,950 --> 00:01:05,380
+The route map shows approach and descent options from climbers' GPS tracks.
+
+16
+00:01:05,980 --> 00:01:09,737
+Topos and photos come from the route's sources, each one credited.
+
+17
+00:01:10,340 --> 00:01:12,438
+And route videos play right in the app.
+
+18
+00:01:13,040 --> 00:01:19,666
+Every time shows where it came from: stated by a source, measured from GPS tracks, or estimated.
+
+19
+00:01:20,270 --> 00:01:23,794
+And the times follow your own pace, which you can set in Settings.
+
+20
+00:01:24,390 --> 00:01:29,346
+Sources lists every page the plan drew on, so you can read them and judge for yourself.
+
+21
+00:01:29,950 --> 00:01:32,783
+Check before you go lists what to confirm before you leave.
+
+22
+00:01:33,380 --> 00:01:36,965
+Ask follow-up questions about the plan, like how to descend.
+
+23
+00:01:36,965 --> 00:01:39,056
+Answers use the plan's own sources.
+
+24
+00:01:39,660 --> 00:01:45,591
+In Community, climbers share condition reports, ticks, corrections and photos, by place.
+
+25
+00:01:46,190 --> 00:01:49,004
+AlpineWise is a decision aid, not a guarantee.
+
+26
+00:01:49,004 --> 00:01:54,325
+It doesn't check closures, so always check access and current conditions before you go.
+
+27
+00:01:54,930 --> 00:01:59,912
+AlpineWise is in invite-only beta on iOS, with Android on its way.
+
+28
+00:01:59,912 --> 00:02:02,555
+Learn more at alpinewise.github.io.

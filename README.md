@@ -4,7 +4,7 @@
 
 AlpineWise plans a climbing day for you: when to leave the car, how long the approach takes, when you should be on the first pitch, how you get down, and whether you'll be back before dark. It builds each plan from a reviewed route catalog and the current weather and avalanche forecasts, and it shows where every number comes from.
 
-[![AlpineWise introduction video](media/video-thumbnail.png)](https://youtu.be/<video-id>)
+[![AlpineWise introduction video](media/video-thumbnail.png)](https://youtu.be/Ykhz9WKKdzw)
 
 *Click the image to watch the introduction on YouTube.*
 
