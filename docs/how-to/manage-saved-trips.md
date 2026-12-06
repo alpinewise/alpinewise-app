@@ -1,6 +1,6 @@
 # Find and manage your saved trips
 
-Last checked against app version: 1.0.26 (iOS), tab and screen names only; steps not yet walked through
+Last checked against app version: 1.0.26 (iOS)
 
 > **Before you go:** a plan is a decision aid. Check closures and access with the land manager, and check the latest weather and avalanche forecast before you leave. See [What a plan does not do](../how-planning-works.md#what-a-plan-does-not-do).
 
@@ -9,19 +9,16 @@ Every plan you make is kept under **Saved trips**, with your question, the resul
 ## Open a saved trip
 
 1. Open the **Saved trips** tab.
-2. Trips are listed under **Upcoming**, with a verdict badge such as **Caution** and the date you saved them. Tap one to open it. You see the plan as it was made, including its **Sources**, and what you asked.
-3. A plan still being made says so. It keeps building if you close the app: open it again once it is ready.
+2. Trips are listed under **Upcoming**, each with its route, area, trip date, a verdict badge such as **Caution**, and when you saved it. Tap one to open it. You see the plan as it was made, including its **Sources**.
+3. A plan still being made says so. It keeps building if you close the app: open it again once it is ready. (Unchecked in the app.)
 
-## Plan it again
+## Plan a trip again
 
-A saved plan keeps the paces and forecast it was made with. To plan the route again with your current settings and a fresh forecast:
+A saved plan keeps the paces and forecast it was made with. To get a fresh plan with your current settings and the latest forecast, go to the **Plan** tab, choose the route again and tap **Create trip plan**. See [Plan a day trip](plan-a-day-trip.md).
 
-1. In **Saved trips**, slide the trip to the left.
-2. Tap **Plan again**, then check the dates and create the plan.
+## Refresh the list
 
-## If the list will not load
-
-Pull down to try again.
+Tap the refresh button at the top right.
 
 ## Next
 

@@ -1,22 +1,19 @@
 # Record how the trip went
 
-Last checked against app version: _not yet checked (draft)_
+Last checked against app version: 1.0.26 (iOS), notes only. The **How did it go?** form was not seen: it may only appear after the trip date.
 
 Telling AlpineWise how a trip went helps your later plans and recommendations. Only you can see your answers and notes.
 
-## Steps
+## Keep a private note
 
-1. Open the trip in **Saved trips**.
-2. Under **How did it go?**, choose what happened: **Climbed**, **Turned back** or **Didn't go**.
-3. Optional: add times such as **Car to car**, **Approach** and **Descent**, and how the **Conditions**, **Weather** and **Route finding** were.
-4. If you turned back, you can say why (optional).
-5. Optional: add a private note on the trip, then tap **Save note**.
-6. Tap **Save**.
+1. Open the trip in **Saved trips** and scroll to **Your notes** ("Only you can see this").
+2. Type your note, for example the snowfield below the base, an anchor or a junction. It can be up to 4,000 characters.
+3. Tap **Save note**.
 
-## Change or remove an answer
+## Say how it went
 
-Open the trip again and edit your answer, or tap **Remove answer**. Your notes are listed under **Your notes** in **Settings**, where you can delete them.
+After the trip, the plan asks **How did it go?** You can choose what happened (for example **Climbed**, **Turned back** or **Didn't go**) and add times and conditions. These labels are from the web app and are unchecked in the iOS app.
 
 ## Who sees it
 
-Your outcome, times and notes are private to you. Trips you climbed or turned back on also count towards your recommendations; you can manage that in [Settings](set-your-level-and-paces.md).
+Your outcome and notes are private to you. Trips you climbed or turned back on can also count towards your recommendations.
