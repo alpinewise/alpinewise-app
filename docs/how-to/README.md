@@ -1,0 +1,22 @@
+# How-to guides
+
+Short, step-by-step guides for one task each. For what AlpineWise does and where its numbers come from, see [How planning works](../how-planning-works.md).
+
+Each guide names the app version it was last checked against. Screens can differ a little between iOS, Android and the web; where a step differs, the guide says so.
+
+## The five tabs
+
+The bar at the bottom of the app has five tabs: **Plan**, **Saved trips**, **My routes**, **Community** and **Settings**.
+
+## Plan
+
+- [Find a route](find-a-route.md)
+- [Plan a day trip](plan-a-day-trip.md)
+- [Plan a multi-day trip](plan-a-multi-day-trip.md)
+- [Read a plan](read-a-plan.md)
+- [Enter your own approach and descent](enter-your-own-approach-and-descent.md)
+- [Ask a follow-up question about a plan](ask-a-follow-up-question.md)
+
+## Coming later
+
+Saved trips, My routes, Community, Settings and getting started guides are still to be written.
