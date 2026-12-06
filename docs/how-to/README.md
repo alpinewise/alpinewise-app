@@ -43,7 +43,3 @@ The bar at the bottom of the app has five tabs: **Plan**, **Saved trips**, **My 
 - [Set your experience level and paces](set-your-level-and-paces.md)
 - [Turn notifications on or off](turn-notifications-on-or-off.md)
 - [Delete your account](delete-your-account.md)
-
-## Coming later
-
-Uploading or making a track guides are still to be written.

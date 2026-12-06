@@ -13,6 +13,8 @@ Some routes have no approach or descent time in their sources. The plan says so.
 3. Enter your approach and descent. You can give a distance or a time, and, if the descent ends somewhere other than where you started, where it **Ends at**.
 4. Tap **Create trip plan**.
 
+If the plan used a recorded GPS track instead, it says so under **Assumptions**; your own times replace it.
+
 The plan lists what you entered under **Assumptions**, so you and anyone you share it with can see which times are yours.
 
 ## Tips
