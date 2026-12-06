@@ -1,6 +1,6 @@
 # Read and post in discussions
 
-Last checked against app version: _not yet checked (draft)_
+Last checked against app version: 1.0.26 (iOS), tab and screen names only; steps not yet walked through
 
 > **Before you go:** posts are what other climbers saw on one day, not checked facts. Check the date on every condition report, check closures with the land manager, and check the latest forecast before you leave. See [What a plan does not do](../how-planning-works.md#what-a-plan-does-not-do).
 
@@ -13,7 +13,9 @@ Posts are visible to every signed-in climber, under the public name you choose. 
 ## Read the feed
 
 1. Open the **Community** tab.
-2. Under **Browse**, pick a region, then a place or route. Use **Up one level** to go back.
+2. Choose **Explore** to browse, or **Following** for places you follow. Pick a **Region**, then **All posts in** that region or one of its **Places**.
+
+![Community, Explore](../../media/screenshots/how-to/community.png)
 3. Read **New posts**. Tap **Filter** to narrow by kind (**Ticks**, **Condition reports**, **Corrections**, **Comments**) or by date. Use **Search posts** to find words.
 4. Tap a post to read its **Replies**.
 

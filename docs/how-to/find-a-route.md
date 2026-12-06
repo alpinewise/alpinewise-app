@@ -1,6 +1,6 @@
 # Find a route
 
-Last checked against app version: _not yet checked (draft)_
+Last checked against app version: 1.0.26 (iOS), tab and screen names only; steps not yet walked through
 
 > **Before you go:** a plan is a decision aid. Check closures and access with the land manager, and check the latest weather and avalanche forecast before you leave. See [What a plan does not do](../how-planning-works.md#what-a-plan-does-not-do).
 
@@ -9,14 +9,20 @@ You can find a route by searching, by browsing near a place, or from a recommend
 ## Search for a route
 
 1. Open the **Plan** tab.
-2. Tap **Find a route**.
-3. Type the route's name or its area, then tap **Find routes**.
-4. Tap a result to see its **Route details**, then tap **Use route** to plan it.
+2. Under **Route**, tap **Find a route** ("Browse routes or describe a climb"). It has two tabs: **Browse routes** and **Recommendations**.
+3. Or type the route's name in **Route name** and its area in **Location**.
+4. Pick a route and use it to plan. The chosen route shows with a **Change route** button.
+
+![The Route card on the Plan tab](../../media/screenshots/how-to/plan-route.png)
 
 ## Browse routes near you
 
 1. Open **Find a route** and choose **Browse routes**.
-2. Tap **Use my location** to start from where you are, or pick a **Catalog region**.
+2. Pick a **Catalog region**, then narrow by location, working down from region to place to route.
+
+![Browse routes, by catalog region and location](../../media/screenshots/how-to/plan-find-a-route.png)
+
+To start from where you are, tap **Use my location** if the app offers it.
 3. To limit the distance, choose **Distance from a place** and set a radius. Tap **Remove radius** to clear it.
 4. Use **Filters** to narrow by grade, number of pitches or climbing type. Choose **Nearest first** to sort by distance.
 5. Tap a route, then **Use route**.

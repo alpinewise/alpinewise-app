@@ -1,6 +1,6 @@
 # Use My routes
 
-Last checked against app version: _not yet checked (draft)_
+Last checked against app version: 1.0.26 (iOS), tab and screen names only; steps not yet walked through
 
 > **Before you go:** a plan is a decision aid. Check closures and access with the land manager, and check the latest weather and avalanche forecast before you leave. See [What a plan does not do](../how-planning-works.md#what-a-plan-does-not-do).
 
@@ -9,9 +9,11 @@ Last checked against app version: _not yet checked (draft)_
 ## See your routes
 
 1. Open the **My routes** tab.
-2. Under **Show**, choose a filter: **All**, **Climbed**, **Not climbed** or **Turned back**.
-3. Each row shows the route's grade and area, how many times you planned and climbed it, and the last trip.
-4. Tap **Show more routes** to see older ones.
+2. Choose **My routes** or **For you** at the top.
+3. Under **My routes**, filter by **Planned**, **Climbed**, **Bailed** or **Unclimbed**.
+4. Each row shows the route's grade, type, length, pitches and region, and how often you planned it.
+
+![My routes](../../media/screenshots/how-to/my-routes.png)
 
 Routes you plan appear here once you make a plan. If the list is empty, make a plan first: see [Plan a day trip](plan-a-day-trip.md). Pull down to retry if it will not load.
 
@@ -25,6 +27,6 @@ Open the route and tap **Plan again**. It starts a new plan with your current se
 
 A route that has left the catalog is marked **No longer in the catalog**. Your plans for it are still there.
 
-## Routes you might like
+## For you
 
-If suggestions are on, **Routes you might like** shows routes similar to ones you have planned or climbed. Tap **Plan this** to start a plan, or **Not interested** to hide one. You can clear your recommendation history in [Settings](set-your-level-and-paces.md).
+The **For you** tab suggests routes similar to ones you have planned or climbed. You can clear your recommendation history in [Settings](set-your-level-and-paces.md).

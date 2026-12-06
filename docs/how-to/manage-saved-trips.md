@@ -1,6 +1,6 @@
 # Find and manage your saved trips
 
-Last checked against app version: _not yet checked (draft)_
+Last checked against app version: 1.0.26 (iOS), tab and screen names only; steps not yet walked through
 
 > **Before you go:** a plan is a decision aid. Check closures and access with the land manager, and check the latest weather and avalanche forecast before you leave. See [What a plan does not do](../how-planning-works.md#what-a-plan-does-not-do).
 
@@ -9,7 +9,7 @@ Every plan you make is kept under **Saved trips**, with your question, the resul
 ## Open a saved trip
 
 1. Open the **Saved trips** tab.
-2. Tap a trip to open it. You see the plan as it was made, including its **Sources**, and what you asked.
+2. Trips are listed under **Upcoming**, with a verdict badge such as **Caution** and the date you saved them. Tap one to open it. You see the plan as it was made, including its **Sources**, and what you asked.
 3. A plan still being made says so. It keeps building if you close the app: open it again once it is ready.
 
 ## Plan it again
