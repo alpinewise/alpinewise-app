@@ -1,6 +1,8 @@
 # Add a route photo
 
-Last checked against app version: _not yet checked (draft)_
+Last checked against app version: not yet checked (draft)
+
+> **Not available yet.** In app version 1.0.26 the Community feed shows "No posts yet. Posting opens soon." This guide is written for when posting opens (alpinewise/alpinewise#735) and has not been checked in the app.
 
 Route photos help other climbers find the approach, the crux and the descent. A photo you add is reviewed before it appears in the catalog.
 

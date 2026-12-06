@@ -1,6 +1,8 @@
 # Hide, block or report a post
 
-Last checked against app version: _not yet checked (draft)_
+Last checked against app version: not yet checked (draft)
+
+> **Not available yet.** In app version 1.0.26 the Community feed shows "No posts yet. Posting opens soon." This guide is written for when posting opens (alpinewise/alpinewise#735) and has not been checked in the app.
 
 You can report a post that breaks the posting terms, and block an author you do not want to see.
 

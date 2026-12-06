@@ -20,7 +20,7 @@ Then:
 4. **Closures** and **Land and permits**: what the sources say. AlpineWise does not check closures: confirm access with the land manager.
 5. **Climber reports:** what other climbers saw. Each is one person on one day, so check its date.
 6. **Sources** (also **Sources & conditions**): the guidebooks, websites and trip reports behind the plan. Open them to read for yourself.
-7. Below these are tiles for **Route videos**, **Land and permits**, **Sources**, **Check before you go**, **Ask about this trip**, **Discussion** and **Your notes** (private to you).
+7. Below these are tiles for **Route details**, **Route map**, **Topos & photos**, **Route videos**, **Land and permits**, **Sources**, **Check before you go**, **Ask about this trip**, **Discussion** and **Your notes** (private to you).
 8. **Assumptions:** what the times rest on, such as your pace and anything estimated. If a time is marked **Estimate**, the sources did not state it. Where a route's sources give no approach or descent time, the plan can use GPS tracks that climbers have recorded of the route instead, and says so. Your own tracks are private to you unless you choose to contribute them.
 
 ## If something looks wrong

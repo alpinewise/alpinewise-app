@@ -1,6 +1,8 @@
 # Read and post in discussions
 
-Last checked against app version: 1.0.26 (iOS), tab and screen names only; steps not yet walked through
+Last checked against app version: not yet checked (draft)
+
+> **Not available yet.** In app version 1.0.26 the Community feed shows "No posts yet. Posting opens soon." This guide is written for when posting opens (alpinewise/alpinewise#735) and has not been checked in the app.
 
 > **Before you go:** posts are what other climbers saw on one day, not checked facts. Check the date on every condition report, check closures with the land manager, and check the latest forecast before you leave. See [What a plan does not do](../how-planning-works.md#what-a-plan-does-not-do).
 
@@ -23,7 +25,7 @@ Some places have an **Overview**, a short summary written by AI from the posts i
 
 ## Follow a place or route
 
-Tap **Follow** on a place or route. Find what you follow under **Following**, and tap **Unfollow** to stop.
+Open a place and tap the bell icon in the top right to follow it. Find what you follow under **Following**, and tap **Unfollow** to stop.
 
 ## Post
 
