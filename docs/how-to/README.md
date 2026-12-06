@@ -17,6 +17,10 @@ The bar at the bottom of the app has five tabs: **Plan**, **Saved trips**, **My 
 - [Enter your own approach and descent](enter-your-own-approach-and-descent.md)
 - [Ask a follow-up question about a plan](ask-a-follow-up-question.md)
 
+## My routes
+
+- [Use My routes](use-my-routes.md)
+
 ## Saved trips
 
 - [Find and manage your saved trips](manage-saved-trips.md)
@@ -30,4 +34,4 @@ The bar at the bottom of the app has five tabs: **Plan**, **Saved trips**, **My 
 
 ## Coming later
 
-Getting started, My routes, Community and notifications guides are still to be written.
+Getting started, uploading or making a track, Community and notifications guides are still to be written.
