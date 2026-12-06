@@ -8,6 +8,11 @@ Each guide names the app version it was last checked against. Screens can differ
 
 The bar at the bottom of the app has five tabs: **Plan**, **Saved trips**, **My routes**, **Community** and **Settings**.
 
+## Getting started
+
+- [Join the beta and sign in](join-the-beta-and-sign-in.md)
+- [A tour of the five tabs](tour-of-the-tabs.md)
+
 ## Plan
 
 - [Find a route](find-a-route.md)
@@ -40,4 +45,4 @@ The bar at the bottom of the app has five tabs: **Plan**, **Saved trips**, **My 
 
 ## Coming later
 
-Getting started, uploading or making a track, and notifications guides are still to be written.
+Uploading or making a track, and notifications guides are still to be written.
