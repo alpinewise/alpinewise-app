@@ -19,4 +19,4 @@ Routes you plan appear here once you make a plan. If the list is empty, make a p
 
 ## For you
 
-The **For you** tab suggests routes similar to ones you have planned or climbed. You can clear your recommendation history in [Settings](set-your-level-and-paces.md).
+The **For you** tab suggests routes similar to ones you have planned or climbed.

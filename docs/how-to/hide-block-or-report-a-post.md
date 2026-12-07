@@ -11,7 +11,7 @@ You can report a post that breaks the posting terms, and block an author you do 
 1. Open the post and tap **More**, then **Report post**.
 2. Choose **Why are you reporting this post?** and tap **Report**.
 
-A moderator reviews reports within 24 hours. The author is not told who reported it.
+A moderator reviews reports. The author is not told who reported it.
 
 ## Block an author
 
@@ -22,4 +22,4 @@ To undo it, open **Settings**, find **Blocked authors** and tap **Unblock**.
 
 ## Your own posts
 
-You can edit or delete your own posts. If a moderator hides one, you can still see it. To dispute a hidden post or a suspension, contact support from **Settings**.
+You can edit or delete your own posts. If a moderator hides one, you can still see it. To dispute a hidden post or a suspension, contact support: the address is in the [full privacy policy](https://alpinewise.github.io/privacy.html).

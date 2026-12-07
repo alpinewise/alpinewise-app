@@ -25,9 +25,7 @@ AlpineWise is in an invite-only beta on iOS (TestFlight). An Android app is on i
 
 The page also has a **Sign up** link, but during the beta sign-up is by invitation only. Use the email address you gave us when you asked to join. If you have not asked yet, do that first, as described above.
 
-If asked to change your password before you can use the app, choose a new one.
-
-In **Settings**, under **Profile**, you can see your name and verified email and set your experience level. **Account** at the bottom has **Sign out**. The app never stores your password.
+In **Settings**, under **Profile**, you can see your name and verified email and set your experience level. **Account** at the bottom has **Sign out**.
 
 ## Next
 

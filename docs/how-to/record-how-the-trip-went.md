@@ -2,7 +2,7 @@
 
 Last checked against app version: 1.0.26 (iOS), notes only. The **How did it go?** form was not seen: it may only appear after the trip date.
 
-Telling AlpineWise how a trip went helps your later plans and recommendations. Only you can see your answers and notes.
+Only you can see your answers and notes.
 
 ## Keep a private note
 
@@ -16,4 +16,4 @@ After the trip, the plan asks **How did it go?** You can choose what happened (f
 
 ## Who sees it
 
-Your outcome and notes are private to you. Trips you climbed or turned back on can also count towards your recommendations.
+Your outcome and notes are private to you.

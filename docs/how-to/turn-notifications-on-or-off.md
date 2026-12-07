@@ -16,5 +16,5 @@ To get a digest, [follow a place or route](read-and-post-in-discussions.md#follo
 ## If you are not getting notifications
 
 - Check that notifications are allowed for AlpineWise in your phone's settings, and that **Notifications** is on.
-- Open the app once: it registers your phone again each launch.
+- Close and reopen the app, then check again.
 - Posts from authors you have blocked never notify you.

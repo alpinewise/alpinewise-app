@@ -14,10 +14,10 @@ Posts are visible to every signed-in climber, under the public name you choose. 
 
 ## Read the feed
 
+![Community, Explore](../../media/screenshots/how-to/community.png)
+
 1. Open the **Community** tab.
 2. Choose **Explore** to browse, or **Following** for places you follow. Pick a **Region**, then **All posts in** that region or one of its **Places**.
-
-![Community, Explore](../../media/screenshots/how-to/community.png)
 3. Read **New posts**. Tap **Filter** to narrow by kind (**Ticks**, **Condition reports**, **Corrections**, **Comments**) or by date. Use **Search posts** to find words.
 4. Tap a post to read its **Replies**.
 
