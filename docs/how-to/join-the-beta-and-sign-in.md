@@ -1,6 +1,6 @@
 # Join the beta and sign in
 
-Last checked against app version: 1.0.26 (iOS), signed-in screens only. The invitation and sign-in screens were not seen.
+Last checked against app version: 1.0.26 (iOS), the sign-in form. The invitation email and TestFlight steps were not seen.
 
 AlpineWise is in an invite-only beta on iOS (TestFlight). An Android app is on its way.
 
@@ -16,11 +16,18 @@ AlpineWise is in an invite-only beta on iOS (TestFlight). An Android app is on i
 
 ## Sign in
 
-1. Open AlpineWise and tap **Sign in**.
-2. Sign in with the account details from your invitation.
-3. If asked to change your password before you can use the app, choose a new one.
+1. Open AlpineWise. A sign-in page opens in a sheet over the app.
+2. Enter your **Email address** and **Password**, then tap **Continue**. Tap the eye icon to show what you typed.
+3. Or tap **Continue with Google** or **Continue with Apple**, if you signed up that way.
+4. If you forgot your password, tap **Reset password**.
 
-In **Settings**, under **Profile**, you can see your name and verified email and set your experience level. **Account** at the bottom has **Sign out**. Sign-in is handled by an identity provider, and the app never stores your password.
+![The sign-in form](../../media/screenshots/how-to/sign-in-form.png)
+
+The page also has a **Sign up** link for people without an account. During the beta, access is by invitation: ask first, as described above.
+
+If asked to change your password before you can use the app, choose a new one.
+
+In **Settings**, under **Profile**, you can see your name and verified email and set your experience level. **Account** at the bottom has **Sign out**. The app never stores your password.
 
 ## Next
 
