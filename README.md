@@ -36,6 +36,7 @@ App Store and Google Play links will appear here when the apps are released.
 
 ## Guides
 
+- [How-to guides](docs/how-to/README.md)
 - [How planning works](docs/how-planning-works.md)
 - [The route catalog](docs/route-catalog.md)
 - [Privacy summary](docs/privacy.md)
