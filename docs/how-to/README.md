@@ -22,14 +22,6 @@ The bar at the bottom of the app has five tabs: **Plan**, **Saved trips**, **My 
 - [Enter your own approach and descent](enter-your-own-approach-and-descent.md)
 - [Ask a follow-up question about a plan](ask-a-follow-up-question.md)
 
-## Community (not open yet)
-
-These guides are for when posting opens.
-
-- [Read and post in discussions](read-and-post-in-discussions.md)
-- [Hide, block or report a post](hide-block-or-report-a-post.md)
-- [Add a route photo](add-a-route-photo.md)
-
 ## My routes
 
 - [Use My routes](use-my-routes.md)
@@ -43,5 +35,4 @@ These guides are for when posting opens.
 ## Settings
 
 - [Set your experience level and paces](set-your-level-and-paces.md)
-- [Turn notifications on or off](turn-notifications-on-or-off.md)
 - [Delete your account](delete-your-account.md)
