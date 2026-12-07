@@ -23,7 +23,7 @@ AlpineWise is in an invite-only beta on iOS (TestFlight). An Android app is on i
 
 ![The sign-in form](../../media/screenshots/how-to/sign-in-form.png)
 
-The page also has a **Sign up** link for people without an account. During the beta, access is by invitation: ask first, as described above.
+The page also has a **Sign up** link, but during the beta sign-up is by invitation only: you can only create an account with the email address that was invited. If you have not been invited, ask first, as described above.
 
 If asked to change your password before you can use the app, choose a new one.
 
