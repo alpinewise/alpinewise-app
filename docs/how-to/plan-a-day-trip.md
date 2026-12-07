@@ -19,13 +19,9 @@ Set your experience level and **My pace** in **Settings** so the times fit you. 
 5. Optional: under **Weather limits**, pick a **Preset** (for example **Standard**: up to 25 mph wind, 0.04 in rain).
 6. Tap **Create trip plan**. **Reset** clears the form.
 
-## Let AlpineWise pick the day
+## Give a range of dates
 
-> **Unchecked in the app:** these steps were not confirmed in 1.0.26, and the toggle name may differ from the one used for overnight trips. See [Plan a multi-day trip](plan-a-multi-day-trip.md).
-
-1. Turn on **Multi-day trip**, then set a **Start date** and an **End date**.
-2. Leave **Camp anyway** off. A route that fits in one day is then planned on the best day in your dates, judged by the forecast.
-3. Tap **Create trip plan**.
+Dates are set the same way for one day or several. To let AlpineWise choose the best day in a range, use the **Multi-day trip** switch to set a **Start date** and an **End date**, and leave **Camp anyway** off. A route that fits in one day is then planned on the best day in your dates, judged by the forecast. A night out needs **Camp anyway**: see [Plan a multi-day trip](plan-a-multi-day-trip.md).
 
 The plan keeps building if you close the app. It is waiting under **Saved trips** when you open the app again.
 
