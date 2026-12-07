@@ -22,6 +22,10 @@ The bar at the bottom of the app has five tabs: **Plan**, **Saved trips**, **My 
 - [Enter your own approach and descent](enter-your-own-approach-and-descent.md)
 - [Ask a follow-up question about a plan](ask-a-follow-up-question.md)
 
+## Community (not open yet)
+
+- [Community](community.md)
+
 ## My routes
 
 - [Use My routes](use-my-routes.md)
@@ -35,4 +39,5 @@ The bar at the bottom of the app has five tabs: **Plan**, **Saved trips**, **My 
 ## Settings
 
 - [Set your experience level and paces](set-your-level-and-paces.md)
+- [Turn notifications on or off](turn-notifications-on-or-off.md)
 - [Delete your account](delete-your-account.md)
