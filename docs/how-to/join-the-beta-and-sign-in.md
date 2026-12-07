@@ -1,18 +1,18 @@
 # Join the beta and sign in
 
-Last checked against app version: 1.0.26 (iOS), the sign-in form. The invitation email and TestFlight steps were not seen.
+Last checked against app version: 1.0.26 (iOS), the sign-in form. The TestFlight install screens were not seen.
 
 AlpineWise is in an invite-only beta on iOS (TestFlight). An Android app is on its way.
 
 ## Ask to join
 
-1. Email [alpinewise.ai@gmail.com](mailto:alpinewise.ai@gmail.com) to ask about joining. Say you would like to try the beta.
-2. Wait for your invitation. Gifts to the project do not speed it up.
+1. Email [alpinewise.ai@gmail.com](mailto:alpinewise.ai@gmail.com) to ask about joining. Say you would like to try the beta, and which email address you will sign in with.
+2. We add that email address to the beta, and send you a link to the beta on TestFlight. Gifts to the project do not speed this up.
 
 ## Install the app
 
-1. When you are invited, open the invitation on your iPhone.
-2. Install TestFlight if you do not have it, then install AlpineWise from the invitation.
+1. Open the TestFlight link on your iPhone.
+2. Install TestFlight if you do not have it, then tap the link again and install AlpineWise.
 
 ## Sign in
 
@@ -23,7 +23,7 @@ AlpineWise is in an invite-only beta on iOS (TestFlight). An Android app is on i
 
 ![The sign-in form](../../media/screenshots/how-to/sign-in-form.png)
 
-The page also has a **Sign up** link, but during the beta sign-up is by invitation only. If you have not been invited, ask first, as described above.
+The page also has a **Sign up** link, but during the beta sign-up is by invitation only. Use the email address you gave us when you asked to join. If you have not asked yet, do that first, as described above.
 
 If asked to change your password before you can use the app, choose a new one.
 
