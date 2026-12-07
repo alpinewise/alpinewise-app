@@ -5,7 +5,7 @@ Last checked against app version: 1.0.26 (iOS), the **Delete account** row only.
 ## Steps
 
 1. Open the **Settings** tab in the iOS app.
-2. Scroll to **Account** at the bottom and choose **Delete account** (shown in red), then confirm.
+2. Scroll to **Account** at the bottom and choose **Delete account** (shown in red). The confirmation step was not checked: follow what the app shows.
 
 If you cannot use the app, contact support. The support address is in the [full privacy policy](https://alpinewise.github.io/privacy.html).
 

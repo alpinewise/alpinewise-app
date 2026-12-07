@@ -1,6 +1,6 @@
 # Rate a plan
 
-Last checked against app version: _not yet checked (draft)_
+Last checked against app version: 1.0.26 (iOS), labels not yet walked through
 
 Your feedback helps improve plans. It is about the plan, not about you.
 

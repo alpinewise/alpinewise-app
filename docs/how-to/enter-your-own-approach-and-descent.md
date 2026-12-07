@@ -13,7 +13,7 @@ Some routes have no approach or descent time in their sources. The plan says so.
 3. Enter an **Approach time** and a **Descent time**, in minutes. Leave a field blank to use the researched time.
 4. Tap **Create trip plan**.
 
-A time you enter replaces the sourced or estimated time. If the plan used a recorded GPS track instead, it says so under **Assumptions**; your own time replaces that too, and is listed there so you and anyone you share it with can see which times are yours.
+A time you enter replaces the sourced or estimated time. If the plan used a recorded GPS track instead, it says so under **Assumptions**; your own time replaces that too, and is listed there so you can see which times are yours.
 
 ## Tips
 

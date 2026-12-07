@@ -21,6 +21,8 @@ Set your experience level and **My pace** in **Settings** so the times fit you. 
 
 ## Let AlpineWise pick the day
 
+> **Unchecked in the app:** these steps were not confirmed in 1.0.26, and the toggle name may differ from the one used for overnight trips. See [Plan a multi-day trip](plan-a-multi-day-trip.md).
+
 1. Turn on **Multi-day trip**, then set a **Start date** and an **End date**.
 2. Leave **Camp anyway** off. A route that fits in one day is then planned on the best day in your dates, judged by the forecast.
 3. Tap **Create trip plan**.

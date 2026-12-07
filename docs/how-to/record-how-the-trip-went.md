@@ -12,7 +12,9 @@ Only you can see your answers and notes.
 
 ## Say how it went
 
-After the trip, the plan asks **How did it go?** You can choose what happened (for example **Climbed**, **Turned back** or **Didn't go**) and add times and conditions. These labels are from the web app and are unchecked in the iOS app.
+> **Unchecked in the iOS app:** the **How did it go?** form was not seen, and the labels below come from the web app.
+
+After the trip, the plan asks **How did it go?** You can choose what happened (for example **Climbed**, **Turned back** or **Didn't go**) and add times and conditions.
 
 ## Who sees it
 

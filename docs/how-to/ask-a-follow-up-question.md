@@ -13,7 +13,7 @@ You can ask about a saved plan's route, descent, gear, schedule or weather. Answ
 3. Tap a suggested question such as **How do I descend?** or **What gear should I bring?**, or type your own under **Ask about parking, descent, gear…**.
 4. Tap the arrow to send it. The answer names the sources it used, as links: open them to check.
 
-Earlier questions and answers stay on the screen. The trash icon clears them. The app shows how many questions you have left for the trip, over a rolling 7 days.
+Earlier questions and answers stay on the screen. The trash icon clears them. The app shows how many questions you have left for the trip.
 
 ## Good questions
 
