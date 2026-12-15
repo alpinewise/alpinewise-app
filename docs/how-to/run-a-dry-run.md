@@ -1,6 +1,6 @@
 # Run a dry run of a plan
 
-Last checked against app version: 1.1.0 (iOS), screen labels read from the app. Not yet walked through step by step.
+Last checked against app version: 1.0.26 (iOS), screen labels read from the app source. Not yet walked through step by step.
 
 > **Before you go:** a plan is a decision aid. Check closures and access with the land manager, and check the latest weather and avalanche forecast before you leave. See [What a plan does not do](../how-planning-works.md#what-a-plan-does-not-do).
 
