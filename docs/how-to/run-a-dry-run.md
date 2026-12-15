@@ -10,14 +10,14 @@ A dry run plays your plan's schedule on the route map. A climber icon walks the 
 
 1. Open a plan from **Saved trips**.
 2. Next to the trip schedule, tap **Dry run** ("Walk the climb on the route map").
-3. Watch it play. Use **Speed** to change the pace, **Auto** to play without taps (turn it off and it waits for you at the base, the top and each night), and **Next stop** to move on.
-4. Tap a stop to see its card. **Replay** starts again.
-5. Tap **Run settings** to set how long it holds at each stop, or to show the time of day. The map dims before sunrise and after sunset, using the plan's own times.
-6. Tap **Close dry run** or **Back to plan** when you are done.
+3. Tap the play button. The climber walks the plan's schedule. The card at the bottom shows the day, the time into the day and the forecast for that day. The bar under it shows daylight and night, and the slider shows where you are in the run.
+4. Tap **1×** to change the speed, and drag the slider to jump to another time.
+5. Tap **Stops** to see each stop's card, such as camp or water.
+6. Tap the settings button beside the speed button to adjust the run.
+7. Switch between **Topo** and **3D preview** at the top, and use the plus and minus buttons to zoom.
+8. Tap the **X** at the top left to close the dry run.
 
-## What-if run
-
-**What-if run** lets you play the day a different way, with prompts such as **Think it through** (if this day went wrong, what would have caused it?). It adds no new data.
+![A dry run on the route map](../../media/screenshots/how-to/dry-run.png)
 
 ## Good to know
 

@@ -16,7 +16,7 @@ AlpineWise is a decision aid. It is not a substitute for local knowledge, curren
 
 **Ask the catalog, and find what to climb.**
 - **Route chat.** ([Guide](../how-to/ask-route-chat.md)) Ask questions across the whole catalog, such as "Which 5.8 alpine routes near Squamish have an approach under two hours?", in My routes. Answers cite their sources.
-- **Lists.** ([Guide](../how-to/use-lists.md)) Short lists of routes picked by the AlpineWise team for a region, with your progress through each (for example 8/20, counting routes you recorded as climbed).
+- **Lists.** ([Guide](../how-to/use-lists.md)) In the Community tab, short lists of routes picked by the AlpineWise team for a region, with your progress through each (for example 8/20, counting routes you recorded as climbed).
 - **Access alerts.** ([Guide](../how-to/read-access-alerts.md)) A daily summary of agency alerts for climbing areas, by region, in the Community tab, each with the agency, date and link to read. It reports what the agency said, not whether a place is open or safe. Check with the land manager.
 - **Dry run.** ([Guide](../how-to/run-a-dry-run.md)) Watch a saved plan play out on the map, from the parking lot along the approach, up the pitches and back down, to get a feel for the day. It is not navigation, and not a statement about current conditions. Available on selected routes.
 

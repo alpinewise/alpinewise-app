@@ -25,6 +25,7 @@ The bar at the bottom of the app has five tabs: **Plan**, **Saved trips**, **My 
 
 ## Community
 
+- [Use route lists](use-lists.md)
 - [Read access alerts](read-access-alerts.md)
 - [Community](community.md) (posting is not open yet)
 
@@ -32,7 +33,6 @@ The bar at the bottom of the app has five tabs: **Plan**, **Saved trips**, **My 
 
 - [Use My routes](use-my-routes.md)
 - [Ask the catalog with Route chat](ask-route-chat.md)
-- [Use route lists](use-lists.md)
 
 ## Saved trips
 
