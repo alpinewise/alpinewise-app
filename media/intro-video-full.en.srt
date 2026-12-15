@@ -59,53 +59,81 @@ Route details lists the grade, the length, and every pitch, from the route's sou
 The route map shows approach and descent options from climbers' GPS tracks.
 
 16
-00:01:05,980 --> 00:01:09,737
-Topos and photos come from the route's sources, each one credited.
+00:01:05,980 --> 00:01:13,743
+A dry run plays the plan's schedule on the route map: the approach, the climb, and the way back, so you can get a feel for the day.
 
 17
-00:01:10,340 --> 00:01:12,438
-And route videos play right in the app.
+00:01:13,743 --> 00:01:14,928
+It isn't navigation.
 
 18
-00:01:13,040 --> 00:01:19,666
-Every time shows where it came from: stated by a source, measured from GPS tracks, or estimated.
+00:01:15,530 --> 00:01:19,045
+Switch to the 3D preview to see the terrain the route crosses.
 
 19
-00:01:20,270 --> 00:01:23,794
-And the times follow your own pace, which you can set in Settings.
+00:01:19,650 --> 00:01:23,407
+Topos and photos come from the route's sources, each one credited.
 
 20
-00:01:24,390 --> 00:01:29,346
-Sources lists every page the plan drew on, so you can read them and judge for yourself.
+00:01:24,010 --> 00:01:26,108
+And route videos play right in the app.
 
 21
-00:01:29,950 --> 00:01:32,783
-Check before you go lists what to confirm before you leave.
+00:01:26,710 --> 00:01:33,336
+Every time shows where it came from: stated by a source, measured from GPS tracks, or estimated.
 
 22
-00:01:33,380 --> 00:01:36,965
-Ask follow-up questions about the plan, like how to descend.
+00:01:33,940 --> 00:01:37,464
+And the times follow your own pace, which you can set in Settings.
 
 23
-00:01:36,965 --> 00:01:39,056
-Answers use the plan's own sources.
+00:01:38,060 --> 00:01:43,016
+Sources lists every page the plan drew on, so you can read them and judge for yourself.
 
 24
-00:01:39,660 --> 00:01:45,591
-In Community, climbers share condition reports, ticks, corrections and photos, by place.
+00:01:43,620 --> 00:01:46,453
+Check before you go lists what to confirm before you leave.
 
 25
-00:01:46,190 --> 00:01:49,004
-AlpineWise is a decision aid, not a guarantee.
+00:01:47,050 --> 00:01:50,635
+Ask follow-up questions about the plan, like how to descend.
 
 26
-00:01:49,004 --> 00:01:54,325
-It doesn't check closures, so always check access and current conditions before you go.
+00:01:50,635 --> 00:01:52,726
+Answers use the plan's own sources.
 
 27
-00:01:54,930 --> 00:01:59,912
-AlpineWise is in invite-only beta on iOS, with Android on its way.
+00:01:53,330 --> 00:01:58,150
+Route chat answers questions about routes in a region, from the catalog and its sources.
 
 28
-00:01:59,912 --> 00:02:02,555
+00:01:58,150 --> 00:02:01,491
+Each answer links the sources it used, so you can check them.
+
+29
+00:02:02,090 --> 00:02:06,310
+Lists are routes the AlpineWise team thinks are worth climbing in a region.
+
+30
+00:02:06,310 --> 00:02:11,261
+Being on a list doesn't make a route safe or easy, so check conditions and access first.
+
+31
+00:02:11,860 --> 00:02:17,791
+In Community, climbers share condition reports, ticks, corrections and photos, by place.
+
+32
+00:02:18,390 --> 00:02:21,204
+AlpineWise is a decision aid, not a guarantee.
+
+33
+00:02:21,204 --> 00:02:26,525
+It doesn't check closures, so always check access and current conditions before you go.
+
+34
+00:02:27,130 --> 00:02:31,731
+AlpineWise is in public beta on iOS, with Android on its way.
+
+35
+00:02:31,731 --> 00:02:34,371
 Learn more at alpinewise.github.io.

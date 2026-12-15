@@ -43,45 +43,69 @@ Route details lists every pitch.
 The map shows approach and descent options from climbers' GPS tracks.
 
 12
-00:00:44,370 --> 00:00:46,862
-Topos and photos, each one credited.
+00:00:44,370 --> 00:00:48,643
+A dry run plays the plan on the map, from the approach to the way back.
 
 13
-00:00:47,460 --> 00:00:48,769
-And route videos.
+00:00:48,643 --> 00:00:49,846
+It isn't navigation.
 
 14
-00:00:49,370 --> 00:00:53,047
-Every time shows where it came from, timed at your own pace.
+00:00:50,450 --> 00:00:53,002
+Switch to the 3D preview to see the terrain.
 
 15
-00:00:53,650 --> 00:00:56,249
-Sources lists every page the plan drew on.
+00:00:53,600 --> 00:00:56,092
+Topos and photos, each one credited.
 
 16
-00:00:56,850 --> 00:00:59,052
-And a list of what to check before you go.
+00:00:56,690 --> 00:00:57,999
+And route videos.
 
 17
-00:00:59,650 --> 00:01:02,272
-Ask follow-up questions about a saved plan.
+00:00:58,600 --> 00:01:02,277
+Every time shows where it came from, timed at your own pace.
 
 18
-00:01:02,870 --> 00:01:05,882
-And see what other climbers report, by place.
+00:01:02,880 --> 00:01:05,479
+Sources lists every page the plan drew on.
 
 19
-00:01:06,480 --> 00:01:08,215
-AlpineWise is a decision aid.
+00:01:06,080 --> 00:01:08,282
+And a list of what to check before you go.
 
 20
-00:01:08,215 --> 00:01:13,002
-It doesn't check closures, so check access and current conditions before you go.
+00:01:08,880 --> 00:01:11,502
+Ask follow-up questions about a saved plan.
 
 21
-00:01:13,600 --> 00:01:17,479
-Invite-only beta on iOS, with Android on its way.
+00:01:12,100 --> 00:01:16,418
+Route chat answers questions about routes in a region, and links its sources.
 
 22
-00:01:17,479 --> 00:01:20,250
+00:01:17,020 --> 00:01:19,640
+Lists of routes the team thinks are worth climbing.
+
+23
+00:01:19,640 --> 00:01:22,208
+Being on a list doesn't make a route safe or easy.
+
+24
+00:01:22,810 --> 00:01:25,822
+And see what other climbers report, by place.
+
+25
+00:01:26,420 --> 00:01:28,155
+AlpineWise is a decision aid.
+
+26
+00:01:28,155 --> 00:01:32,942
+It doesn't check closures, so check access and current conditions before you go.
+
+27
+00:01:33,540 --> 00:01:36,963
+Public beta on iOS, with Android on its way.
+
+28
+00:01:36,963 --> 00:01:39,685
 Learn more at alpinewise.github.io.
