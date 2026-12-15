@@ -24,11 +24,11 @@ AlpineWise is a decision aid. It is not a substitute for local knowledge, curren
 
 Climbers who plan their own alpine and multipitch days: people who already read guidebooks, trip reports and forecasts, and want them pulled together into one plan they can check, rather than a guide service.
 
-## Status: invite-only beta
+## Status: public beta
 
-AlpineWise is in an invite-only beta on iOS (TestFlight). An Android app is on its way.
+AlpineWise is in public beta on iOS (TestFlight), open to everyone. To get the TestFlight link, email [alpinewise.ai@gmail.com](mailto:alpinewise.ai@gmail.com). An Android app is on its way. See the [announcement](docs/announcements/public-beta.md).
 
-To ask about joining the beta, email [alpinewise.ai@gmail.com](mailto:alpinewise.ai@gmail.com).
+Questions or problems: [alpinewise.ai@gmail.com](mailto:alpinewise.ai@gmail.com).
 
 ## Download
 
@@ -36,6 +36,8 @@ App Store and Google Play links will appear here when the apps are released.
 
 ## Guides
 
+- [Public beta announcement](docs/announcements/public-beta.md)
+- [Release history](docs/release-history.md)
 - [How-to guides](docs/how-to/README.md)
 - [How planning works](docs/how-planning-works.md)
 - [The route catalog](docs/route-catalog.md)
@@ -45,7 +47,7 @@ App Store and Google Play links will appear here when the apps are released.
 
 [![Support AlpineWise on Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20AlpineWise-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/alpinewise)
 
-If AlpineWise is useful to you, you can leave a one-time gift on Ko-fi. A gift is optional and gives nothing in return: no features, no higher limits and no beta access, and it doesn't speed up an invitation. AlpineWise is not a charity, and gifts are not tax-deductible.
+If AlpineWise is useful to you, you can leave a one-time gift on Ko-fi. A gift is optional and gives nothing in return: no features and no higher limits. AlpineWise is not a charity, and gifts are not tax-deductible.
 
 ## Licence
 

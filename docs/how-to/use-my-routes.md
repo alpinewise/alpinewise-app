@@ -9,8 +9,8 @@ Last checked against app version: 1.0.26 (iOS), the list only. Opening a route w
 ## See your routes
 
 1. Open the **My routes** tab.
-2. Choose **My routes** or **For you** at the top.
-3. Under **My routes**, filter by **Planned**, **Climbed**, **Bailed** or **Unclimbed**.
+2. Choose a segment at the top: **Planned**, **Lists**, **For you** or **Ask**. **Lists** and **Ask** are described in [Use route lists](use-lists.md) and [Ask the catalog with Route chat](ask-route-chat.md).
+3. Under **Planned**, filter by **Planned**, **Climbed**, **Bailed** or **Unclimbed**.
 4. Each row shows the route's grade, type, length, pitches and region, and how often you planned it.
 
 ![My routes](../../media/screenshots/how-to/my-routes.png)
