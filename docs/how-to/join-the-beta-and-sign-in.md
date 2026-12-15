@@ -1,13 +1,13 @@
 # Join the beta and sign in
 
-Last checked against app version: 1.0.26 (iOS), the sign-in form. The TestFlight install screens were not seen.
+Last checked against app version: 1.0.26 (iOS), the sign-in form.
 
 AlpineWise is in public beta on iOS (TestFlight), open to everyone. An Android app is on its way.
 
 ## Install the app
 
-1. Install TestFlight on your iPhone if you do not have it.
-2. Open the AlpineWise beta link in TestFlight and install AlpineWise.
+1. Email [alpinewise.ai@gmail.com](mailto:alpinewise.ai@gmail.com) and ask for the TestFlight link. Use the email address you will sign in with.
+2. Open the link on your iPhone. Install TestFlight if you do not have it, then install AlpineWise from it.
 
 ## Sign in
 

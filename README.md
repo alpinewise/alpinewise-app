@@ -26,7 +26,7 @@ Climbers who plan their own alpine and multipitch days: people who already read 
 
 ## Status: public beta
 
-AlpineWise is in public beta on iOS (TestFlight), open to everyone. An Android app is on its way. See the [announcement](docs/announcements/public-beta.md).
+AlpineWise is in public beta on iOS (TestFlight), open to everyone. To get the TestFlight link, email [alpinewise.ai@gmail.com](mailto:alpinewise.ai@gmail.com). An Android app is on its way. See the [announcement](docs/announcements/public-beta.md).
 
 Questions or problems: [alpinewise.ai@gmail.com](mailto:alpinewise.ai@gmail.com).
 

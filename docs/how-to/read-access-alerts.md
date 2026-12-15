@@ -1,6 +1,6 @@
 # Read access alerts
 
-Last checked against app version: 1.0.26 (iOS), against screenshots. Not yet walked through step by step.
+Last checked against app version: 1.0.26 (iOS).
 
 > **Before you go:** alerts are a summary of what agencies posted. They are not a check of whether a place is open, closed or safe. Always confirm with the agency, and see [What a plan does not do](../how-planning-works.md#what-a-plan-does-not-do).
 
