@@ -1,6 +1,6 @@
 # AlpineWise is in public beta
 
-*Draft for review. Date: [release date].*
+*14 December 2026. Draft for review.*
 
 AlpineWise plans a climbing day for you: when to leave the car, how long the approach takes, when you should be on the first pitch, how you get down, and whether you'll be back before dark. Today the beta opens to everyone, on iOS. An Android app is on its way.
 
@@ -13,6 +13,12 @@ AlpineWise is a decision aid. It is not a substitute for local knowledge, curren
 - Plan a longer route over several days, with a day-by-day schedule. See [Plan a multi-day trip](../how-to/plan-a-multi-day-trip.md).
 - Give a range of dates and AlpineWise suggests a day in it, based on the forecast.
 - Read why it chose that day, and the sources and assumptions behind every time. See [Read a plan](../how-to/read-a-plan.md).
+
+**Ask the catalog, and find what to climb.**
+- **Route chat.** Ask questions across the whole catalog, such as "Which 5.8 alpine routes near Squamish have an approach under two hours?", in My routes. Answers cite their sources.
+- **Lists.** Short lists of routes picked by the AlpineWise team for a region, with your progress through each (for example 8/20, counting routes you recorded as climbed).
+- **Access alerts.** A daily digest of agency alerts for the places you follow, each with the agency, date and link to read. It reports what the agency said, not whether a place is open or safe. Check with the land manager.
+- **Dry run.** Watch a climb play out on the map, from the parking lot along the approach, up the pitches and back down, to get a feel for the day. It is not navigation, and not a statement about current conditions. Available on selected routes.
 
 **Start from a reviewed route catalog.**
 - Routes come with pitches, rappels, approach and descent notes, parking and landmarks, gathered from published sources and reviewed before they reach the app. See [The route catalog](../route-catalog.md).
