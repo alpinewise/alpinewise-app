@@ -8,13 +8,15 @@ Route chat answers questions about routes in a region, from the catalog and its 
 
 ## Steps
 
-1. Open the **My routes** tab and choose **Ask** at the top.
+1. Open the **My routes** tab and choose **Ask** at the top, beside **Planned**, **Lists** and **For you**.
 2. Under **Region**, pick the region to ask about.
-3. Tap a question under **Try asking**, or type your own under **Ask a question**, then tap **Ask**.
+3. Tap a suggested question, or type your own under **Ask a question**, then tap **Ask**.
 4. Wait for the answer. The screen shows what it is doing, such as **Searching routes…** or **Checking the answer…**. Longer answers can take a few minutes. Tap **Cancel** to stop.
 5. Read the answer and open its sources. **As of** shows when the information is from. A line that says **Check this one: the sources differ or may be out of date.** means you should read the sources yourself.
 6. Tap **Ask next** for a follow-up, such as which of the routes named has the shortest approach.
 7. To plan a route from an answer, tap **Plan this route**. Check the date, then tap **Create trip plan**.
+
+![Route chat in My routes](../../media/screenshots/how-to/route-chat.png)
 
 ## Good questions
 

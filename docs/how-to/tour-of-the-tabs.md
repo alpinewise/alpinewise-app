@@ -8,7 +8,7 @@ The bar at the bottom of the app has five tabs.
 | --- | --- | --- |
 | **Plan** | Choose a route, dates and weather limits, and get a plan for the day | [Find a route](find-a-route.md), [Plan a day trip](plan-a-day-trip.md), [Plan a multi-day trip](plan-a-multi-day-trip.md), [Read a plan](read-a-plan.md) |
 | **Saved trips** | Every plan you have made, to reopen, rate or ask about | [Find and manage your saved trips](manage-saved-trips.md), [Rate a plan](rate-a-plan.md) |
-| **My routes** | The routes you have planned (filter by **Planned**, **Climbed**, **Bailed**, **Unclimbed**), **For you** suggestions, and **Ask** (Route chat) | [Use My routes](use-my-routes.md), [Route chat](ask-route-chat.md) |
+| **My routes** | The routes you have planned (filter by **Planned**, **Climbed**, **Bailed**, **Unclimbed**), **Lists**, **For you** suggestions, and **Ask** (Route chat) | [Use My routes](use-my-routes.md), [Route chat](ask-route-chat.md) |
 | **Community** | Posts from other climbers, by place, in **Following** and **Explore**, route **Lists**, and daily **Alerts**. Posting is not open yet | [Use route lists](use-lists.md), [Read access alerts](read-access-alerts.md), [Community](community.md) |
 | **Settings** | Your profile and experience, request allowance, notifications, pace, units and account | [Set your experience level and paces](set-your-level-and-paces.md), [Turn notifications on or off](turn-notifications-on-or-off.md), [Delete your account](delete-your-account.md) |
 

@@ -8,7 +8,7 @@ A list is a short set of routes picked by the AlpineWise team for a region, such
 
 ## Steps
 
-1. Open the **Community** tab and choose **Lists** at the top, beside **Following**, **Explore** and **Alerts**.
+1. Open the **Community** tab and choose **Lists** at the top, beside **Following**, **Explore** and **Alerts**. You can also open **My routes** and choose **Lists**.
 2. Pick a region from the menu under the tabs. The lists for that region appear below it.
 3. Open a list. It shows **Climbed**, for example "8 of 20 climbed", and each route's grade, pitches and source.
 4. Tap a route to read about it. Tap **Plan this route** to plan it, or **Open your plan** if you already have one.
