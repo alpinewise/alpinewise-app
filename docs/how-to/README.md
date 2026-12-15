@@ -21,14 +21,18 @@ The bar at the bottom of the app has five tabs: **Plan**, **Saved trips**, **My 
 - [Read a plan](read-a-plan.md)
 - [Enter your own approach and descent](enter-your-own-approach-and-descent.md)
 - [Ask a follow-up question about a plan](ask-a-follow-up-question.md)
+- [Run a dry run of a plan](run-a-dry-run.md)
 
-## Community (not open yet)
+## Community
 
-- [Community](community.md)
+- [Read access alerts](read-access-alerts.md)
+- [Community](community.md) (posting is not open yet)
 
 ## My routes
 
 - [Use My routes](use-my-routes.md)
+- [Ask the catalog with Route chat](ask-route-chat.md)
+- [Use route lists](use-lists.md)
 
 ## Saved trips
 
