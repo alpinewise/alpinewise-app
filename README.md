@@ -37,6 +37,7 @@ App Store and Google Play links will appear here when the apps are released.
 ## Guides
 
 - [Public beta announcement](docs/announcements/public-beta.md)
+- [Release history](docs/release-history.md)
 - [How-to guides](docs/how-to/README.md)
 - [How planning works](docs/how-planning-works.md)
 - [The route catalog](docs/route-catalog.md)
