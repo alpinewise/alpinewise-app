@@ -16,7 +16,10 @@ AlpineWise plans a climbing day for you: when to leave the car, how long the app
 - **Shows its sources and assumptions.** Each plan lists the sources it used and the assumptions behind its times, so you can judge them yourself.
 - **Times it at your pace.** Times come from your experience level, and you can set your own minutes per pitch, rappel and walk. Upload GPS tracks of your own trips to see how your approach and descent compare with other climbers' times.
 - **Answers follow-up questions** about a saved plan.
-- **Shares what climbers see on the ground.** Ticks, condition reports, photos and corrections from other signed-in climbers, by place.
+- **Goes with you.** Save a plan as [route cards](docs/how-to/use-route-cards.md) you can read without a signal, and check in as you go with notes and photos.
+- **Records your trip.** Your [GPS recording](docs/how-to/record-your-trip.md) shows where you are beside the plan's line, and stays on your phone unless you choose to save or share it.
+- **Tells the story after.** Turn your photos into a [trip video](docs/how-to/make-a-trip-video.md), or write a [trip report](docs/how-to/write-a-trip-report.md) for other climbers.
+- **Shares what climbers see on the ground.** Ticks, trip reports, condition reports, photos and corrections from other signed-in climbers, by place.
 
 AlpineWise is a decision aid. It is not a substitute for local knowledge, current access notices or your own judgment, and it does not check closures. See [How planning works](docs/how-planning-works.md).
 
