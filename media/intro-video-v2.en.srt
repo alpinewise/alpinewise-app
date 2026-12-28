@@ -1,0 +1,163 @@
+1
+00:00:00,350 --> 00:00:05,026
+AlpineWise: plan the climb, take it with you, and tell the story after.
+
+2
+00:00:05,630 --> 00:00:08,616
+Start by picking a route from the reviewed catalog.
+
+3
+00:00:08,616 --> 00:00:12,129
+Here, the Direct North Ridge of Mount Stuart, in Washington.
+
+4
+00:00:12,730 --> 00:00:16,920
+Choose your dates, when you'll leave the car, and how your party climbs.
+
+5
+00:00:17,520 --> 00:00:20,936
+You get a full plan, with a clear call and its reasons.
+
+6
+00:00:20,936 --> 00:00:23,668
+Here it's a conditional go, over three days.
+
+7
+00:00:24,270 --> 00:00:29,154
+The schedule lays out each day against sunrise and sunset, timed at your own pace.
+
+8
+00:00:29,750 --> 00:00:34,288
+Conditions shows the forecasts for your dates, as they stood when the plan was made.
+
+9
+00:00:34,890 --> 00:00:39,309
+The map shows the approach and the descent, from climbers' GPS tracks.
+
+10
+00:00:39,910 --> 00:00:42,780
+A dry run plays the plan on the map, or in 3D,
+
+11
+00:00:42,780 --> 00:00:46,960
+so you can get a feel for the approach, the climb and the way down.
+
+12
+00:00:46,960 --> 00:00:48,208
+It isn't navigation.
+
+13
+00:00:50,510 --> 00:00:53,329
+When the plan looks right, save it as route cards.
+
+14
+00:00:53,329 --> 00:00:56,881
+They stay on your phone, so you can read them without a signal.
+
+15
+00:00:57,480 --> 00:01:00,747
+Swipe through them one at a time: the map, the approach,
+
+16
+00:01:00,747 --> 00:01:04,189
+and the pitches, with the grade and what to expect on each.
+
+17
+00:01:08,080 --> 00:01:10,884
+On the day, start the trip and record it with GPS.
+
+18
+00:01:10,884 --> 00:01:12,791
+The recording stays on your phone.
+
+19
+00:01:13,390 --> 00:01:18,224
+The trip screen shows where you are, beside the plan's line, and what comes next.
+
+20
+00:01:18,224 --> 00:01:20,909
+The line is an estimate, so trust the ground.
+
+21
+00:01:21,510 --> 00:01:24,848
+Check in on the cards as you go, and add a note or a photo.
+
+22
+00:01:24,848 --> 00:01:28,469
+Each check-in keeps the time, and your position if you allow it.
+
+23
+00:01:32,110 --> 00:01:35,239
+Back at the car, one tap stops the recording.
+
+24
+00:01:38,210 --> 00:01:41,275
+Then play the whole trip back on the map, stop by stop.
+
+25
+00:01:41,275 --> 00:01:44,174
+Your track is drawn beside the times you checked in.
+
+26
+00:01:47,810 --> 00:01:49,836
+Turn your photos into a trip video.
+
+27
+00:01:49,836 --> 00:01:52,035
+Pick the photos, a look and the music.
+
+28
+00:01:52,035 --> 00:01:53,424
+It's made on your phone.
+
+29
+00:01:54,020 --> 00:01:57,934
+Here's this climb: in past Lake Ingalls, the bivy at Goat Pass,
+
+30
+00:01:57,934 --> 00:02:02,096
+up the ridge, through the crux on pitch three, and onto the summit.
+
+31
+00:02:07,120 --> 00:02:08,594
+And write a trip report.
+
+32
+00:02:08,594 --> 00:02:13,628
+Choose which check-ins and notes go in, and ask for a draft, or write it yourself.
+
+33
+00:02:14,230 --> 00:02:16,816
+Edit the words, add photos, and preview it.
+
+34
+00:02:16,816 --> 00:02:21,446
+Readers see only the photos you add, and nothing is posted until you post it.
+
+35
+00:02:25,830 --> 00:02:28,749
+In Community, climbers share trip reports,
+
+36
+00:02:28,749 --> 00:02:31,947
+condition reports, ticks and photos, by place.
+
+37
+00:02:32,550 --> 00:02:35,385
+AlpineWise is a decision aid, not a guarantee.
+
+38
+00:02:35,385 --> 00:02:36,988
+It doesn't check closures,
+
+39
+00:02:36,988 --> 00:02:40,685
+so always check access and current conditions before you go.
+
+40
+00:02:41,290 --> 00:02:44,191
+AlpineWise is in public beta on iOS.
+
+41
+00:02:44,191 --> 00:02:47,011
+Learn more at alpinewise.github.io.
