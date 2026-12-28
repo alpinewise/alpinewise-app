@@ -23,11 +23,18 @@ The bar at the bottom of the app has five tabs: **Plan**, **Saved trips**, **My 
 - [Ask a follow-up question about a plan](ask-a-follow-up-question.md)
 - [Run a dry run of a plan](run-a-dry-run.md)
 
+## On the trip and after
+
+- [Take your plan with you on route cards](use-route-cards.md)
+- [Record your trip with GPS](record-your-trip.md)
+- [Make a trip video](make-a-trip-video.md)
+- [Write a trip report](write-a-trip-report.md)
+
 ## Community
 
 - [Use route lists](use-lists.md)
 - [Read access alerts](read-access-alerts.md)
-- [Community](community.md) (posting is not open yet)
+- [Community](community.md)
 
 ## My routes
 
