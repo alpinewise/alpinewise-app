@@ -1,0 +1,35 @@
+TITLE
+AlpineWise: plan the climb, record it, tell the story (Direct North Ridge, Mt Stuart)
+
+DESCRIPTION
+AlpineWise is a trip planner for alpine multipitch climbs. Plan the climb, take it with you on route cards, record the trip, then turn it into a trip video and a trip report.
+
+In this walkthrough we take one climb the whole way through in the iOS app: the Direct North Ridge of Mt Stuart, in Washington.
+- Plan: a clear call with its reasons, a schedule against sunrise and sunset, forecasts for your dates, a route map and a dry run you can play on the map or in 3D.
+- Route cards: the plan saved on your phone, so you can read it without a signal.
+- On the day: record your trip with GPS, see where you are beside the plan's line, and check in with notes and photos. The recording stays on your phone.
+- Trip video: your photos, a look and music, made on your phone.
+- Trip report: choose what goes in, ask for a draft or write it yourself, and preview it. Nothing is posted until you post it.
+
+About this example: the photos are real. The trip is simulated, including its GPS walk, times and dates. The plan was made on December 27 and is shown for illustration only.
+
+AlpineWise is a decision aid, not a guarantee. It doesn't check closures. Check access and current conditions before you go. Forecasts, sources and times can be wrong or out of date. The app is not for navigation: trust the ground, not the line.
+
+AlpineWise is in a public beta on iOS. An Android app is on its way.
+Learn more: https://alpinewise.github.io/
+
+Chapters
+0:00 Pick a route and set your dates
+0:17 The plan, schedule and conditions
+0:35 Map and dry run
+0:50 Route cards
+1:08 Record your trip and check in
+1:32 Back at the car and trip playback
+1:48 Trip video
+2:07 Trip report and Community
+2:32 A decision aid, not a guarantee
+
+Narration is a synthetic voice. No music.
+
+TAGS
+alpine climbing, multipitch, trip planning, mountaineering, Mt Stuart, Direct North Ridge, climbing app, trip report, GPS tracking

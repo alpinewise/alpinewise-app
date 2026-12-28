@@ -4,7 +4,7 @@
 
 AlpineWise plans a climbing day for you: when to leave the car, how long the approach takes, when you should be on the first pitch, how you get down, and whether you'll be back before dark. The beta is open to everyone on iOS. An Android app is planned, with no date yet.
 
-Watch the [introduction video](https://youtu.be/6fx2r5YwXAo) (1:40, synthetic narration, no music).
+Watch the [introduction video](https://youtu.be/Yd9SyFaFTU8) (2:48, synthetic narration, no music). The trip in it is simulated; the photos are real.
 
 AlpineWise is a decision aid. It is not a substitute for local knowledge, current access notices or your own judgment, and it does not check closures. See [What a plan does not do](../how-planning-works.md#what-a-plan-does-not-do).
 
