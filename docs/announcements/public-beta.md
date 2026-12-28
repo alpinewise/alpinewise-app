@@ -49,6 +49,7 @@ AlpineWise is a decision aid. It is not a substitute for local knowledge, curren
 ## Not in this release
 
 - Posting in Community (ticks, condition reports and photos) is not open yet. You can browse Following and Explore, and we'll announce it when posting opens.
+  *Update, December 2026: posting in Community is now open, including [trip reports](../how-to/write-a-trip-report.md).*
 - An Android app.
 - Closures and access: plans and route chat do not check them. Confirm with the land manager before you go.
 
